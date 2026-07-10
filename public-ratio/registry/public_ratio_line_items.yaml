@@ -1,0 +1,121 @@
+line_items:
+  - id: PR_LINE_RESIDENTIAL
+    display_name_zh: 住宅
+    display_name_en: Residential
+    bucket: PRIVATE
+    excel_line_item_zh: 住宅
+    aliases_zh:
+      - 住宅
+    requires_review: false
+    notes: Main residential private area.
+
+  - id: PR_LINE_BALCONY
+    display_name_zh: 陽臺
+    display_name_en: Balcony
+    bucket: PRIVATE
+    excel_line_item_zh: 陽臺
+    aliases_zh:
+      - 陽臺
+      - 陽台
+    requires_review: false
+    notes: Balcony area treated as private in the current golden fixture model.
+
+  - id: PR_LINE_COMMERCIAL_CLINIC
+    display_name_zh: 店鋪診所
+    display_name_en: Commercial / Clinic
+    bucket: PRIVATE
+    excel_line_item_zh: 店鋪診所
+    aliases_zh:
+      - 店鋪診所
+      - 店鋪
+      - 診所
+    requires_review: false
+    notes: Commercial or clinic private area.
+
+  - id: PR_LINE_COMMON_ENTRY
+    display_name_zh: 共同出入空間
+    display_name_en: Common Entry
+    bucket: LIMITED_COMMON
+    excel_line_item_zh: 共同出入空間
+    aliases_zh:
+      - 共同出入空間
+    requires_review: false
+    notes: Shared entry/circulation space.
+
+  - id: PR_LINE_COMMON_ENTRY_NON_FAR
+    display_name_zh: 共同出入空間(不計容)
+    display_name_en: Common Entry Non-FAR
+    bucket: LIMITED_COMMON
+    excel_line_item_zh: 共同出入空間(不計容)
+    aliases_zh:
+      - 共同出入空間(不計容)
+      - 共同出入空間（不計容）
+    requires_review: false
+    notes: Non-FAR common entry area; requires Non-FAR traceability in BIM template.
+
+  - id: PR_LINE_LOBBY
+    display_name_zh: 共同出入空間(梯廳)
+    display_name_en: Lobby
+    bucket: LIMITED_COMMON
+    excel_line_item_zh: 共同出入空間(梯廳)
+    aliases_zh:
+      - 共同出入空間(梯廳)
+      - 共同出入空間（梯廳）
+      - 梯廳
+    requires_review: false
+    notes: Lobby/circulation line item.
+
+  - id: PR_LINE_HOA
+    display_name_zh: 管委會使用空間
+    display_name_en: HOA Use
+    bucket: GENERAL_COMMON
+    excel_line_item_zh: 管委會使用空間
+    aliases_zh:
+      - 管委會使用空間
+      - 管委會
+    requires_review: false
+    notes: HOA or management committee use area.
+
+  - id: PR_LINE_MEP
+    display_name_zh: 機電設備空間
+    display_name_en: MEP Equipment
+    bucket: LIMITED_COMMON
+    excel_line_item_zh: 機電設備空間
+    aliases_zh:
+      - 機電設備空間
+      - 機電
+      - 設備空間
+    requires_review: true
+    notes: Current model maps to Limited Common, but project-specific rules may require review.
+
+  - id: PR_LINE_PUBLIC_USE
+    display_name_zh: 公共使用空間
+    display_name_en: Public Use
+    bucket: GENERAL_COMMON
+    excel_line_item_zh: 公共使用空間
+    aliases_zh:
+      - 公共使用空間
+    requires_review: false
+    notes: General common public-use area.
+
+  - id: PR_LINE_PARKING
+    display_name_zh: 停車空間
+    display_name_en: Parking
+    bucket: PARKING
+    excel_line_item_zh: 停車空間
+    aliases_zh:
+      - 停車空間
+      - 停車
+    requires_review: false
+    notes: Parking area used by the parking adjustment model.
+
+  - id: PR_LINE_REVIEW_REQUIRED
+    display_name_zh: Review Required
+    display_name_en: Review Required
+    bucket: REVIEW_REQUIRED
+    excel_line_item_zh: Review Required
+    aliases_zh:
+      - Review Required
+      - 需人工確認
+    requires_review: true
+    notes: Placeholder for rows that cannot be safely mapped from current BIM data.

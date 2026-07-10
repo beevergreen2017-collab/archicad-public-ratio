@@ -1,0 +1,104 @@
+rules:
+  - id: attached_balcony
+    priority: 10
+    match_type: regex
+    pattern: "(陽台|露台|雨遮|花台)"
+    category: ATTACHED_BALCONY
+    confidence: HIGH
+    note: "Attached balcony-like spaces are classified before main-use rules."
+
+  - id: attached_other
+    priority: 20
+    match_type: regex
+    pattern: "(平台|夾層|空調機房平台)"
+    category: ATTACHED_OTHER
+    confidence: AMBIGUOUS
+    note: "Attached or semi-attached space; review manually."
+
+  - id: lc_entry_non_far
+    priority: 30
+    match_type: regex
+    pattern: "共同出入.*(不計容|不計入容積|免計容積)"
+    category: LC_ENTRY_NON_FAR
+    confidence: HIGH
+    note: "Specific non-FAR common entry rule."
+
+  - id: lc_lobby
+    priority: 40
+    match_type: regex
+    pattern: "(共同出入.*梯廳|梯廳|門廳|大廳)"
+    category: LC_LOBBY
+    confidence: HIGH
+    note: "Lobby and lift-hall common area."
+
+  - id: lc_entry
+    priority: 50
+    match_type: contains
+    pattern: "共同出入"
+    category: LC_ENTRY
+    confidence: HIGH
+    note: "General common entry area."
+
+  - id: lc_hoa
+    priority: 60
+    match_type: regex
+    pattern: "(管委會|管理委員會|管理室|警衛室)"
+    category: LC_HOA
+    confidence: HIGH
+    note: "HOA or management common area."
+
+  - id: lc_mep
+    priority: 70
+    match_type: regex
+    pattern: "(機電|電氣|電信|消防|泵浦|水箱|發電機|設備)"
+    category: LC_MEP
+    confidence: AMBIGUOUS
+    note: "MEP boundary depends on project interpretation."
+
+  - id: gc_parking_floor
+    priority: 80
+    match_type: regex
+    pattern: "(停車|車道|汽車|機車|車位)"
+    category: GC_PARKING_FLOOR
+    confidence: HIGH
+    note: "Parking floor or parking-related common area."
+
+  - id: gc_public
+    priority: 90
+    match_type: regex
+    pattern: "(公共|共用|公設|公共使用)"
+    category: GC_PUBLIC
+    confidence: AMBIGUOUS
+    note: "Public-use wording needs manual review."
+
+  - id: gc_other_refuge
+    priority: 100
+    match_type: regex
+    pattern: "(避難|防空|緊急)"
+    category: GC_OTHER
+    confidence: AMBIGUOUS
+    note: "Refuge/emergency spaces need manual review."
+
+  - id: excluded_void
+    priority: 110
+    match_type: regex
+    pattern: "(挑空|中庭|戶外|外部)"
+    category: EXCLUDED
+    confidence: AMBIGUOUS
+    note: "Possibly excluded from allocation; review manually."
+
+  - id: main_commercial
+    priority: 200
+    match_type: regex
+    pattern: "(店鋪|商業|商場|辦公|事務所)"
+    category: MAIN_COMMERCIAL
+    confidence: HIGH
+    note: "Main commercial private-use area."
+
+  - id: main_residential
+    priority: 210
+    match_type: regex
+    pattern: "(住宅|住家|臥室|客廳|餐廳|廚房|主臥)"
+    category: MAIN_RESIDENTIAL
+    confidence: HIGH
+    note: "Main residential private-use area."

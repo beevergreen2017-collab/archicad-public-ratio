@@ -1,0 +1,19 @@
+{
+  "fixtureName": "case_343",
+  "projectName": "\u67d0343\u6236\u90fd\u66f4\u4f4f\u5b85\u6848",
+  "description": "Golden fixture for registered-share public ratio model. Re-anchored 2026-06-07 to the 115.06.02 daishu roof-projection-supplement revision (ADR-003 golden trace): GeneralCommonGross 7766.90 -> 7760.53 (the +6.37 m2 community-pool daishu coefficient was the un-supplemented residue), giving 34.0590% instead of the prior 34.0656%.",
+  "inputs": {
+    "PrivateArea": 11681.48,
+    "LimitedCommonArea": 3781.47,
+    "GeneralCommonGross": 7760.53,
+    "ResidentShare": 0.29020,
+    "ParkingShare": 0.70980
+  },
+  "expected": {
+    "ExpectedPublicRatioRegistered": 0.3405902793688326
+  },
+  "tolerance": {
+    "ExpectedPublicRatioRegistered": 0.001,
+    "ShareConservation": 0.000001
+  }
+}

@@ -1,0 +1,30 @@
+buckets:
+  - id: PRIVATE
+    display_name_zh: 專有部分
+    display_name_en: Private
+    description: Areas assigned to private ownership or private use for public-ratio calculation.
+    calculation_role: private_area
+
+  - id: LIMITED_COMMON
+    display_name_zh: 一部共有
+    display_name_en: Limited Common
+    description: Common areas assigned to limited/shared ownership scope.
+    calculation_role: limited_common_area
+
+  - id: GENERAL_COMMON
+    display_name_zh: 全部共有
+    display_name_en: General Common
+    description: Common areas assigned to all owners or project-wide public/common use.
+    calculation_role: general_common_area
+
+  - id: PARKING
+    display_name_zh: 停車空間
+    display_name_en: Parking
+    description: Parking areas handled by the public-ratio parking adjustment model.
+    calculation_role: parking_area
+
+  - id: REVIEW_REQUIRED
+    display_name_zh: 需人工確認
+    display_name_en: Review Required
+    description: Areas that cannot be safely classified from current BIM data.
+    calculation_role: review_required_area

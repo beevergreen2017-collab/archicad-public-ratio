@@ -1,0 +1,9 @@
+resident_shares:
+  - case_id: case_343
+    basis: registered
+    resident_numerator: 29020
+    parking_numerator: 70980
+    denominator: 100000
+    confidence: high
+    source_doc: "115_06_02代書總登面積計算表(1150526版)"
+    as_of_date: "2026-06-05"

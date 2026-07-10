@@ -1,0 +1,96 @@
+rules:
+  - id: attached_balcony
+    priority: 10
+    match_type: regex
+    pattern: "(陽台|露台|雨遮|花台)"
+    suggested: "附屬建物"
+    confidence: HIGH
+    note: "Attached spaces should be reviewed before main-use residential rules."
+
+  - id: lc_entry_non_far
+    priority: 20
+    match_type: regex
+    pattern: "共同出入.*(不計容|不計入容積|免計容積)"
+    suggested: "共有部分"
+    confidence: HIGH
+    note: "Common entry with non-FAR wording."
+
+  - id: lc_lobby
+    priority: 30
+    match_type: regex
+    pattern: "(共同出入.*梯廳|梯廳|門廳|大廳)"
+    suggested: "共有部分"
+    confidence: HIGH
+    note: "Lobby and lift-hall spaces are likely common ownership."
+
+  - id: lc_entry
+    priority: 40
+    match_type: contains
+    pattern: "共同出入"
+    suggested: "共有部分"
+    confidence: HIGH
+    note: "General common entry area."
+
+  - id: lc_hoa
+    priority: 50
+    match_type: regex
+    pattern: "(管委會|管理委員會|管理室|警衛室)"
+    suggested: "共有部分"
+    confidence: HIGH
+    note: "HOA or management area."
+
+  - id: lc_mep
+    priority: 60
+    match_type: regex
+    pattern: "(機電|電氣|電信|消防|泵浦|水箱|發電機|設備)"
+    suggested: "共有部分"
+    confidence: AMBIGUOUS
+    note: "MEP ownership category depends on project convention."
+
+  - id: parking
+    priority: 70
+    match_type: regex
+    pattern: "(停車|車道|汽車|機車|車位)"
+    suggested: "停車空間"
+    confidence: AMBIGUOUS
+    note: "Parking ownership needs manual review against project property table."
+
+  - id: public_use
+    priority: 80
+    match_type: regex
+    pattern: "(公共|共用|公設|公共使用)"
+    suggested: "共有部分"
+    confidence: AMBIGUOUS
+    note: "Public-use wording requires ownership review."
+
+  - id: refuge
+    priority: 90
+    match_type: regex
+    pattern: "(避難|防空|緊急)"
+    suggested: "共有部分"
+    confidence: AMBIGUOUS
+    note: "Refuge/emergency spaces require manual review."
+
+  - id: excluded
+    priority: 100
+    match_type: regex
+    pattern: "(挑空|中庭|戶外|外部)"
+    suggested: "不計產權"
+    confidence: AMBIGUOUS
+    note: "Possibly excluded; confirm with drawings and area schedule."
+
+  - id: main_commercial
+    priority: 200
+    match_type: regex
+    pattern: "(店鋪|商業|商場|辦公|事務所)"
+    suggested: "專有部分"
+    confidence: HIGH
+    note: "Main commercial private ownership candidate."
+
+  - id: main_residential
+    priority: 210
+    match_type: regex
+    pattern: "(住宅|住家|臥室|客廳|餐廳|廚房|主臥)"
+    suggested: "專有部分"
+    confidence: HIGH
+    note: "Main residential private ownership candidate."

@@ -1,0 +1,61 @@
+{
+  "case_id": "mock_demo",
+  "display": {
+    "case_name": "Synthetic Demo (not a real project)",
+    "mode": "demo"
+  },
+  "shares": {
+    "residential": 250,
+    "parking": 750,
+    "denominator": 1000,
+    "provenance": {
+      "source": "registry",
+      "doc": "synthetic round demo shares 250/750/1000; not a real project",
+      "date": "2026-06-07"
+    }
+  },
+  "golden": {
+    "public_ratio": 0.2,
+    "provenance": {
+      "source": "registry",
+      "doc": "synthetic demo, constructed from round numbers to hit 20.00%; contains no real project figures",
+      "date": "2026-06-07"
+    }
+  },
+  "tolerances": {
+    "area_m2": 0.5,
+    "ratio_pp": 0.005,
+    "provenance": {
+      "source": "estimator",
+      "doc": "demo defaults",
+      "date": "2026-06-07"
+    }
+  },
+  "registered_areas": {
+    "exclusive_total": 8000.0,
+    "pools": {
+      "P_COMMUNITY": 6000.0,
+      "P_SMALL": 500.0
+    },
+    "provenance": {
+      "source": "registry",
+      "doc": "synthetic, equals live fixture by construction",
+      "date": "2026-06-07"
+    }
+  },
+  "pool_share_basis": {
+    "P_COMMUNITY": "registry_residential_share",
+    "P_SMALL": "full"
+  },
+  "live_binding": {
+    "area_property": "MOCK_AREA",
+    "classify_property": "MOCK_CLASS",
+    "pool_map": {
+      "MAIN": "EXCLUSIVE_MAIN",
+      "BAL": "EXCLUSIVE_BALCONY",
+      "COMM": "P_COMMUNITY",
+      "SMALL": "P_SMALL",
+      "PARK": "EXCLUDED"
+    }
+  }
+}

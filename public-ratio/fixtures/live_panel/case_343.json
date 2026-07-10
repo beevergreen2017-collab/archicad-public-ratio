@@ -1,0 +1,166 @@
+{
+  "case_id": "case_343",
+  "display": {
+    "case_name": "\u67d0343\u6236\u90fd\u66f4\u4f4f\u5b85\u6848",
+    "mode": "registered \u55ae\u4e00\u72c0\u614b"
+  },
+  "shares": {
+    "residential": 29020,
+    "parking": 70980,
+    "denominator": 100000,
+    "provenance": {
+      "source": "registry",
+      "doc": "\u4ee3\u66f8\u7e3d\u767b\u9762\u7a4d decode(repo \u7248)+ kuma-bim-platform registered-share \u6a21\u578b(commit 1bd32bd)",
+      "date": "2026-06-05",
+      "note": "\u767b\u8a18\u539f\u59cb\u503c,\u975e\u63a8\u5c0e\u503c;loader \u9a57\u8b49\u9589\u5408,\u7981\u6b62 default"
+    }
+  },
+  "golden": {
+    "public_ratio": 0.3405902793688322,
+    "provenance": {
+      "source": "registry",
+      "doc": "115.06.02 daishu total-registration area table (roof-projection-supplement revision), V-cell public ratio",
+      "date": "2026-06-07",
+      "note": "re-anchored 2026-06-07 (ADR-003 golden trace). Prior golden 34.0656% was computed from the un-roof-supplemented community gross (7766.90); the entire 0.0066pp gap is the +6.37 m2 community-pool daishu coefficient (7766.90 -> 7760.53). This roof-supplement value 34.0590% is the registration truth. registered_areas now hits golden -> T3-3 PASS."
+    }
+  },
+  "tolerances": {
+    "area_m2": 0.5,
+    "ratio_pp": 0.005,
+    "provenance": {
+      "source": "estimator",
+      "doc": "decode \u5168\u68df\u91cd\u7b97\u6700\u5927\u8aa4\u5dee 0.087 m2,\u53d6\u4fdd\u5b88\u4e0a\u754c;ratio_pp \u70ba\u66ab\u5b9a\u9810\u8a2d,\u5f85 Kuma \u88c1\u793a",
+      "date": "2026-06-06",
+      "tbv": true
+    }
+  },
+  "registered_areas": {
+    "exclusive_total": 11681.48,
+    "exclusive_main": 10861.12,
+    "exclusive_balcony": 820.36,
+    "pools": {
+      "P_COMMUNITY": {
+        "raw": 7760.53
+      },
+      "P_A_BIG": {
+        "raw": 872.24
+      },
+      "P_A_SMALL": {
+        "raw": 1139.73
+      },
+      "P_B_BIG": {
+        "raw": 640.67
+      },
+      "P_B_SMALL": {
+        "raw": 1128.83
+      }
+    },
+    "_reference": {
+      "registered_total_D": 17715.055806,
+      "v_cell_public_ratio": 0.3405902793688322,
+      "parking_total_slots": 137,
+      "parking_sellable_slots": 130,
+      "parking_share_per_slot": 546,
+      "parking_side_share": 70980,
+      "parking_area_m2": 5508.424194,
+      "slots_counted_into_common": 7,
+      "community_pool_breakdown": {
+        "building_use": 2717.49,
+        "parking_use": 5043.04
+      }
+    },
+    "provenance": {
+      "source": "registry",
+      "doc": "115.06.02\u4ee3\u66f8\u7e3d\u767b\u9762\u7a4d\u8a08\u7b97\u8868.xlsx \u9762\u7a4d\u8868 \u5408\u8a08\u5217+r370\uff08\u7248\u672c\uff1a\u5e73\u9762\u57161150526(\u88dc\u5c4b\u7a81)\uff09",
+      "date": "2026-06-02"
+    }
+  },
+  "pool_share_basis": {
+    "P_COMMUNITY": "registry_residential_share",
+    "P_A_BIG": "full",
+    "P_A_SMALL": "full",
+    "P_B_BIG": "full",
+    "P_B_SMALL": "full"
+  },
+  "live_binding": {
+    "area_property": "\u5340\u57df/\u88ab\u6e2c\u91cf\u7684\u9762\u7a4d",
+    "classify_property": "\u5c08\u6709\u5171\u7528\u5716<\u8a2d\u5b9a>/\u5340\u5206\u6240\u6709",
+    "balcony_area_property": [
+      "gdl:TAI_BalconyArea",
+      "gdl:TAI_BalconyArea2"
+    ],
+    "pool_map": {
+      "\u5171\u7528\u90e8\u5206\uff1a\u4e00\u90e8\u5171\u6709(A\u68df\u5927\u516c)": "P_A_BIG",
+      "\u5171\u7528\u90e8\u5206\uff1a\u4e00\u90e8\u5171\u6709(A\u68df\u5c0f\u516c)": "P_A_SMALL",
+      "\u5171\u7528\u90e8\u5206\uff1a\u4e00\u90e8\u5171\u6709(B\u68df\u5927\u516c)": "P_B_BIG",
+      "\u5171\u7528\u90e8\u5206\uff1a\u4e00\u90e8\u5171\u6709(B\u68df\u5c0f\u516c)": "P_B_SMALL",
+      "\u5171\u7528\u90e8\u5206\uff1a\u793e\u5340\u5927\u516c": "P_COMMUNITY",
+      "\u5c08\u6709\u90e8\u5206\uff1a\u5c08\u6709\u90e8\u5206": "EXCLUSIVE_MAIN"
+    },
+    "_note": "\u767b\u8a18\u967d\u53f0\u53e3\u5f91 = \u5de5\u4f5c\u967d\u53f0(TAI_BalconyArea) + \u666f\u89c0\u967d\u53f0(TAI_BalconyArea2)\uff0c\u4e09\u623f\u4ee5\u4e0a\u7522\u54c1\u5169\u8005\u4e26\u8a2d\uff08Kuma \u88c1\u793a 2026-06-06\uff09",
+    "story_property": "tapir:floorIndex",
+    "unit_gdl_param": "TAI_Household",
+    "htype_property": "\u5bb9\u7a4d\u6aa2\u8a0e<\u8a2d\u5b9a>/\u6236\u578b\u5206\u985e\u8272\u5f69",
+    "category_overrides": {
+      "property": "\u5340\u57df/\u5340\u57df\u985e\u5225\u4ee3\u78bc",
+      "map": {
+        "J-1": "EXCLUDED"
+      }
+    },
+    "_massing_note": "massing_binding names captured BYTE-EXACT from the live model (SYA3 v2 probe, GetDetailsOfProperties) and injected programmatically - zero re-transcription. All 8 PRESENT+READABLE 5/5 (2026-06-28). \u6a13\u5c64\u5206\u5340 enum strings (O3) are matched by CJK substring in massing.partition_kind, not hardcoded.",
+    "massing_binding": {
+      "partition": "\u5bb9\u7a4d\u6aa2\u8a0e<\u8a2d\u5b9a>/\u6a13\u5c64\u5206\u5340",
+      "floor_area": "\u5bb9\u7a4d\u6aa2\u8a0e<\u52ff\u6539>/\u6a13\u5730\u677f\u9762\u7a4d",
+      "far_direct": "\u5bb9\u7a4d\u6aa2\u8a0e<\u52ff\u6539>/\u5bb9\u7a4d\u6a13\u5730\u677f\u9762\u7a4d(\u6709\u68af\u5ef3)",
+      "hall_c4": "\u5bb9\u7a4d\u6aa2\u8a0e<\u8a2d\u5b9a>/\u8a2d\u8a08\u68af\u5ef3\u9762\u7a4d [m\u00b2] (\u5404\u5411\u22672m\u90e8\u4efd)",
+      "far_exclude_f2": "\u5bb9\u7a4d\u6aa2\u8a0e<\u52ff\u6539>/\u8a2d\u8a08\u4e0d\u8a08\u5165\u57fa\u5730\u5bb9\u7a4d\u9762\u7a4d",
+      "other_g": "\u5bb9\u7a4d\u6aa2\u8a0e<\u52ff\u6539>/\u5176\u5b83\u4e0d\u8a08\u5165\u5bb9\u7a4d\u9762\u7a4d",
+      "balcony_design": "\u5bb9\u7a4d\u6aa2\u8a0e<\u52ff\u6539>/\u8a2d\u8a08\u967d\u81fa\u9762\u7a4d(\u6df1\u5ea6\u22662m\u90e8\u5206)",
+      "basement_far_area": "\u5bb9\u7a4d\u6aa2\u8a0e<\u52ff\u6539>/\u5730\u4e0b\u5c64\u8a08\u5165\u5bb9\u7a4d\u9762\u7a4d"
+    }
+  },
+  "t3_2_tolerances": {
+    "policy": "per_item_abs",
+    "multiplier": 1.5,
+    "provenance": "2026-06-07 recon final diff x1.5; base = 115.06.02 daishu table (roof-projection-supplement revision); per-item absolute, no floor (b_large +/-1.68 margin small - known risk, ADR-003)",
+    "items_m2": {
+      "main": 191.96,
+      "balcony": 41.01,
+      "a_large": 28.62,
+      "a_small": 7.47,
+      "b_large": 1.68,
+      "b_small": 8.99,
+      "community_large": 9.56
+    },
+    "figure_map": {
+      "main": "exclusive_main",
+      "balcony": "exclusive_balcony",
+      "a_large": "P_A_BIG",
+      "a_small": "P_A_SMALL",
+      "b_large": "P_B_BIG",
+      "b_small": "P_B_SMALL",
+      "community_large": "P_COMMUNITY"
+    }
+  },
+  "story_filter": {
+    "mode": "min_story_anchor",
+    "anchor_name": "FS",
+    "provenance": {
+      "source": "office_convention",
+      "doc": "FS yi-xia jie fei jian-zhu ceng; panel/schedule same basis (home story >= FS). ADR-004.",
+      "date": "2026-06-07"
+    }
+  },
+  "massing_golden": {
+    "total_floor_area": 22229.86,
+    "far_floor_area": 11708.11,
+    "hall_c4": 1751.37,
+    "far_exclude_f2": 1161.62,
+    "_note": "building-permit 總樓地板面積表 (case_343). 地上 容積 = A - C4 - F2 - G. far_floor_area 11708.11 is the PERMIT 容積; the BIM far_direct is ~11694.47 (-13.64). That gap is the 162-2 梯廳 cap computed in the permit 清單 (Type PS check), NOT element-readable (Gate-2 recon 2026-06-28). massing reports far_direct as BIM truth and records reconcile.schedule_cap_delta (D-SYA1.8).",
+    "provenance": {
+      "source": "registry",
+      "doc": "建照 總樓地板面積表 某343戶都更住宅案; A-C4-F2-G subtractive (PDF p4)",
+      "date": "2026-06-28"
+    }
+  }
+}

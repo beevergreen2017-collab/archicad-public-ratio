@@ -1,0 +1,10 @@
+[
+  {"guid": "sample-001", "zone_name": "住宅", "story": "1F", "area_m2": 80.0},
+  {"guid": "sample-002", "zone_name": "店鋪", "story": "1F", "area_m2": 45.0},
+  {"guid": "sample-003", "zone_name": "住宅陽台", "story": "2F", "area_m2": 8.0},
+  {"guid": "sample-004", "zone_name": "共同出入不計容", "story": "1F", "area_m2": 20.0},
+  {"guid": "sample-005", "zone_name": "共同出入梯廳", "story": "2F", "area_m2": 18.0},
+  {"guid": "sample-006", "zone_name": "機電設備", "story": "B1", "area_m2": 12.0},
+  {"guid": "sample-007", "zone_name": "避難層", "story": "R1", "area_m2": 50.0},
+  {"guid": "sample-008", "zone_name": "XYZ未知", "story": "3F", "area_m2": 10.0}
+]

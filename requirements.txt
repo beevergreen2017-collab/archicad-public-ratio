@@ -1,0 +1,6 @@
+pytest
+PyYAML
+# The Archicad Python API ("archicad") is required only for the live-read path
+# that pulls geometry from a running Archicad session. Install it per
+# Graphisoft's instructions (it ships with Archicad); see README. The
+# calculation and test paths run without a live Archicad connection.

@@ -1,0 +1,32 @@
+[
+  {
+    "line_item": "\u4f4f\u5b85",
+    "bucket": "Private",
+    "total_area": 30.75
+  },
+  {
+    "line_item": "\u967d\u81fa",
+    "bucket": "Private",
+    "total_area": "8.5"
+  },
+  {
+    "line_item": "\u5171\u540c\u51fa\u5165\u7a7a\u9593",
+    "bucket": "Limited Common",
+    "total_area": 20.0
+  },
+  {
+    "line_item": "\u516c\u5171\u4f7f\u7528\u7a7a\u9593",
+    "bucket": "General Common",
+    "total_area": 40.0
+  },
+  {
+    "line_item": "\u505c\u8eca\u7a7a\u9593",
+    "bucket": "Parking",
+    "total_area": 100.0
+  },
+  {
+    "line_item": "Unknown",
+    "bucket": "Unknown",
+    "total_area": 12.0
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "zone_name": "\u4f4f\u5b85",
+    "category": "H-2",
+    "coownership": "\u5c08\u6709\u90e8\u5206",
+    "count": 2,
+    "total_area": 30.75
+  },
+  {
+    "zone_name": "\u4f4f\u5b85",
+    "category": "H-2",
+    "coownership": "\u5168\u90e8\u5171\u6709",
+    "count": 1,
+    "total_area": 5.0
+  },
+  {
+    "zone_name": "\u967d\u53f0",
+    "category": "J-1",
+    "coownership": "\u5c08\u6709\u90e8\u5206",
+    "count": 1,
+    "total_area": "8.5"
+  },
+  {
+    "zone_name": "\u505c\u8eca\u7a7a\u9593",
+    "category": "O-5",
+    "coownership": "\u5168\u90e8\u5171\u6709",
+    "count": 3,
+    "total_area": 100.0
+  },
+  {
+    "zone_name": "\u5171\u540c\u51fa\u5165\u7a7a\u9593(\u4e0d\u8a08\u5bb9)",
+    "category": "O-1b",
+    "coownership": "\u5171\u7528\u90e8\u5206\uff1a\u5168\u90e8\u5171\u6709",
+    "count": 4,
+    "total_area": 80.0
+  },
+  {
+    "zone_name": "",
+    "category": "O-5",
+    "coownership": "---",
+    "count": 1,
+    "total_area": 25.0
+  },
+  {
+    "zone_name": "",
+    "category": "O-1b",
+    "coownership": "\u5171\u7528\u90e8\u5206\uff1a\u5168\u90e8\u5171\u6709",
+    "count": 1,
+    "total_area": 10.0
+  },
+  {
+    "zone_name": "",
+    "category": "G-3",
+    "coownership": "\u5c08\u6709\u90e8\u5206\uff1a\u5c08\u6709\u90e8\u5206",
+    "count": 1,
+    "total_area": 7.0
+  },
+  {
+    "zone_name": "\u672a\u77e5\u7a7a\u9593",
+    "category": "UNKNOWN",
+    "coownership": "---",
+    "count": 1,
+    "total_area": 12.0
+  }
+]

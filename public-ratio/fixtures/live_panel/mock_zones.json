@@ -1,0 +1,36 @@
+[
+  {
+    "guid": "m1",
+    "area": 5000.0,
+    "class_value": "MAIN",
+    "story": "1F",
+    "unit": "A1"
+  },
+  {
+    "guid": "m2",
+    "area": 3000.0,
+    "class_value": "MAIN",
+    "story": "1F",
+    "unit": "A2"
+  },
+  {
+    "guid": "c1",
+    "area": 4000.0,
+    "class_value": "COMM"
+  },
+  {
+    "guid": "c2",
+    "area": 2000.0,
+    "class_value": "COMM"
+  },
+  {
+    "guid": "s1",
+    "area": 500.0,
+    "class_value": "SMALL"
+  },
+  {
+    "guid": "p1",
+    "area": 9000.0,
+    "class_value": "PARK"
+  }
+]

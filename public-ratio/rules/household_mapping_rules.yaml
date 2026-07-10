@@ -1,0 +1,41 @@
+# L2 household-code mapping rules (ADR L2-1, schema L2-1.1).
+# Maps a deed-table household code (+ its floor) to the BIM TAI_Household key.
+# STRUCTURE ONLY: no deed roster, no per-household data ever lives here.
+# Resolution order: explicit > pattern > hold (lower priority number first
+# within a section). The "戶" suffix and provenance live in this data layer so
+# the loader/resolver source stays code-only.
+schema_version: "L2-1.1"
+normalize: NFKC
+resolution_order:
+  - explicit
+  - pattern
+  - hold
+
+patterns:
+  - id: identity_plus_hu
+    priority: 50
+    description: "BIM key = NFKC(deed code) + household suffix; default for SA store + residential codes."
+    transform: append_suffix
+    suffix: "戶"
+    provenance:
+      source: ADR L2-1
+      doc: "(internal ADR L2-1, not published)"
+      date: "2026-06-14"
+
+explicit:
+  - id: sb_store_deed_errata
+    priority: 10
+    description: "1F store units recorded on the deed table as B1-B5 map to BIM SB1-SB5; floor-gated so 12F residential B1-5 stay on identity."
+    transform: to_canonical_then_append
+    match:
+      deed_pattern: "^B([1-5])$"
+      floor: "1F"
+    to_canonical: "SB{n}"
+    suffix: "戶"
+    provenance:
+      source: office_errata
+      doc: "(internal ADR L2-1, not published) ; ADR-004 (internal, not published)"
+      source_fix: "deed 1F B1-5 == BIM SB1-5 (store); floor==1F gate keeps 12F B1-5 residential on identity"
+      date: "2026-06-14"
+
+holds: []

@@ -1,0 +1,38 @@
+[
+  {
+    "guid": "zone-001",
+    "element_id": "Z-001",
+    "zone_name": "\u4f4f\u5b85",
+    "story": "2F",
+    "area": 10.5,
+    "category": "H-2",
+    "coownership": "\u5c08\u6709\u90e8\u5206"
+  },
+  {
+    "guid": "zone-002",
+    "element_id": "Z-002",
+    "zone_name": "\u4f4f\u5b85",
+    "story": "3F",
+    "area": "20.25",
+    "category": "H-2",
+    "coownership": "\u5c08\u6709\u90e8\u5206"
+  },
+  {
+    "guid": "zone-003",
+    "element_id": "Z-003",
+    "zone_name": "\u4f4f\u5b85",
+    "story": "4F",
+    "area": 5.0,
+    "category": "H-2",
+    "coownership": "\u5168\u90e8\u5171\u6709"
+  },
+  {
+    "guid": "zone-004",
+    "element_id": "Z-004",
+    "zone_name": "\u505c\u8eca\u7a7a\u9593",
+    "story": "B1",
+    "area": 100.0,
+    "category": "O-5",
+    "coownership": "\u5168\u90e8\u5171\u6709"
+  }
+]
